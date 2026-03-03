@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+
+<body>
+        <form>
+
+            <h2>Simple Calculator</h2>
+            <br>
+            <label for="">a:</label>
+            <input type="number" id="num1" step="any">
+            <br>
+            <br>
+
+            <label for="">b:</label>
+            <input type="number" id="num2" step="any">
+            <br>
+            <br>
+            <button type="button" onclick="add()">Addition</button>
+            <button type="button" onclick="subtract()">Difference</button>
+            <button type="button" onclick="multiply()">Multiply</button>
+            <button type="button" onclick="divide()">Divide</button>
+
+            <h3>Result:</h3>
+            <div id="result"> </div>
+
+        </form>
+    </div>
+
+<script>
+
+function add(){
+    let n1 = parseFloat(document.getElementById("num1").value);
+    let n2 = parseFloat(document.getElementById("num2").value);
+    let resultDiv = document.getElementById("result");
+    resultDiv.innerHTML="num1" + "num2";
+}
+
+function subtract(){
+    let n1 = parseFloat(document.getElementById("num1").value);
+    let n2 = parseFloat(document.getElementById("num2").value);
+    let result;
+    let resultDiv = document.getElementById("result");
+    resultDiv.innerHTML="num1" - "num2";
+}
+
+
+function multiply(){
+    let n1 = parseFloat(document.getElementById("num1").value);
+    let n2 = parseFloat(document.getElementById("num2").value);
+    let resultDiv = document.getElementById("result");
+    resultDiv.innerHTML="num1" * "num2"
+
+}
+
+function divide(){
+    let n1 = parseFloat(document.getElementById("num1").value);
+    let n2 = parseFloat(document.getElementById("num2").value);
+    let resultDiv = document.getElementById("result");
+    resultDiv.innerHTML="num1" / "num2"
+
+    
+}
+
+</script>
+
+</body>
+</html>
